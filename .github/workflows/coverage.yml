@@ -15,7 +15,7 @@ jobs:
       - name: Setup rust toolchain
         uses: dtolnay/rust-toolchain@stable
         with:
-          toolchain: stable
+          toolchain: "1.85.1"
       - uses: taiki-e/install-action@v2
         with:
           tool: cargo-llvm-cov

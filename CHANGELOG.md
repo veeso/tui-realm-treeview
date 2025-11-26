@@ -14,6 +14,12 @@
 
 ---
 
+## next
+
+Unreleased
+
+- Set MSRV
+
 ## 3.0.0
 
 Released on 26/06/2025

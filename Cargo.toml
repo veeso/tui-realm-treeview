@@ -3,6 +3,7 @@ name = "tui-realm-treeview"
 version = "3.0.0"
 authors = ["Christian Visintin"]
 edition = "2024"
+rust-version = "1.85.1"
 categories = ["command-line-utilities"]
 description = "Treeview component for tui-realm"
 documentation = "https://docs.rs/tui-realm-treeview"
